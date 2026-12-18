@@ -1,0 +1,1 @@
+- [Sea sensor logger](sea-sensor-logger/README.md): ESP32 + GPS + DS18B20, stage 1 (Not run).
